@@ -7,6 +7,8 @@ The dashboard provides valuable insights into revenue trends, profit distributio
 
 ---
 
+<img width="1417" height="796" alt="image" src="https://github.com/user-attachments/assets/09186509-55f0-40fa-81c5-0e423426d2ed" />
+
 ## 🚀 Key Features
 
 - *Dynamic & Interactive Dashboard*  
