@@ -126,7 +126,7 @@ This dashboard enables:
 ## 📎 Author
 
 *Created by:* Tanushree Janbandhu  
-📧 [Your email or LinkedIn link if you wish to include]  
+ 
 🎨 Passionate about turning raw data into meaningful visual stories using Power BI.
 
 ---
